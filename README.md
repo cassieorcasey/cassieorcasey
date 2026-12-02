@@ -8,7 +8,6 @@ Aspiring Data Scientist, building toward Lead Data Scientist. I learn by buildin
 - [harga-satuan-struk](https://github.com/cassieorcasey/harga-satuan-struk): recovers the unit price of 3 items from 3 receipts that only show totals, and warns when the numbers look off.
 - [solver-three-variables-linear-system](https://github.com/cassieorcasey/solver-three-variables-linear-system): Gaussian elimination from scratch that prints every row operation, with exact fractions and no NumPy.
 - [localkey](https://github.com/cassieorcasey/localkey): offline password generator that reports entropy for every password, refuses ones under 60 bits, and has a 100,000-sample chi-square test behind its randomness.
-- [practice-math](https://github.com/cassieorcasey/practice-math): Claude skill that tutors math one step at a time and recalculates your work before calling it right or wrong (English and Indonesian).
 - [ideavault](https://github.com/cassieorcasey/ideavault): CLI that captures ideas as one-line notes and converts them into markdown files with frontmatter and tags; standard library only.
 
 ## Cassandra Suite
