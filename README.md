@@ -2,19 +2,6 @@
 
 Currently a Data Scientist focused on Core AI, Pricing, and Risk. quietly leveling up to become an Applied Scientist.
 
-## Focus
-
-- **Now:** Python, SQL, discrete math, algebra
-- **Next:** Statistics, data analysis, machine learning
-- **Later:** AI strategy, project scoping, mentoring
-
-## Learning projects
-
-- [linear-algebra-from-scratch](https://github.com/cassieorcasey/linear-algebra-from-scratch): linear algebra built from scratch in Python
-- [localkey](https://github.com/cassieorcasey/localkey): password generator in Python
-- [kalkulator-alokasi-portofolio](https://github.com/cassieorcasey/kalkulator-alokasi-portofolio): portfolio allocation calculator
-- [My-Learn-Python-Fundamentals](https://github.com/cassieorcasey/My-Learn-Python-Fundamentals): Python syntax, data structures, OOP
-
 ## Cassandra Suite
 
 Personal apps for my study and daily routine.
