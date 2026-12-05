@@ -1,6 +1,6 @@
 # Cassandra Su
 
-Aspiring Data Scientist, building toward Lead Data Scientist. I learn by building: every repo here is a step in my learning or a tool I made to support it.
+Currently a Data Scientist focused on Core AI, Pricing, and Risk. quietly leveling up to become an Applied Scientist.
 
 ## Focus
 
