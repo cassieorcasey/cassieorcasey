@@ -1,6 +1,6 @@
 # Cassandra Su
 
-Aspiring Data Scientist, building toward Lead Data Scientist. I learn by building: every repo here is a step in my learning or a tool I made to support it.
+Side project era, purely for the vibes.
 
 ## Projects
 
@@ -19,7 +19,3 @@ Personal apps for my study and daily routine.
 - [Wishy](https://github.com/cassieorcasey/wishy): shopping wishlist board
 - [Synthesis](https://github.com/cassieorcasey/synthesis): mind map of my learning materials
 - [Conway](https://github.com/cassieorcasey/conway): Lead Data Science roadmap
-
-## Stack
-
-Python · SQL · Git
