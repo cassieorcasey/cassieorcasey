@@ -43,9 +43,7 @@ Personal apps for my study and daily routine.
 ## Stack
 
 <p>
-  <img src="https://cdn.simpleicons.org/python/6b7280" height="40" alt="Python">&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/html5/6b7280" height="40" alt="HTML">&nbsp;&nbsp;&nbsp;
-  <img src="https://cdn.simpleicons.org/git/6b7280" height="40" alt="Git">
+  <img src="https://skillicons.dev/icons?i=python,html,git" alt="Python, HTML, Git">
 </p>
 
 ## Activity
