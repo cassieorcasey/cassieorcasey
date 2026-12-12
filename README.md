@@ -1,4 +1,4 @@
-# Cassandra Su
+# Cassandra Su Karpathy
 
 Currently a Data Scientist focused on Core AI, Pricing, and Risk. quietly leveling up to become an Applied Scientist.
 
