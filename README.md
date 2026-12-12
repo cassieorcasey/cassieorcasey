@@ -14,11 +14,11 @@ Built to be used, explored, and improved along the way.
 **[Explore cassandra.suite](https://cassieorcasey.github.io/cassandra-home/)** ·
 [View the repository](https://github.com/cassieorcasey/cassandra-home)
 
-- **[Lemma](https://github.com/cassieorcasey/lemma)** — a notebook for what I understood after studying, with an optional timer.
-- **[Synthesis](https://github.com/cassieorcasey/synthesis)** — a mind map for organizing learning materials and resources.
-- **[Conway](https://github.com/cassieorcasey/conway)** — my Lead Data Science learning roadmap, with notes and progress tracking.
-- **[Subset](https://github.com/cassieorcasey/subset)** — envelope budgeting backed by Google Sheets.
-- **[Wishy](https://github.com/cassieorcasey/wishy)** — a wishlist board for organizing and comparing things I want to buy.
+- **[Lemma](https://github.com/cassieorcasey/lemma)** : a notebook for what I understood after studying, with an optional timer.
+- **[Synthesis](https://github.com/cassieorcasey/synthesis)** : a mind map for organizing learning materials and resources.
+- **[Conway](https://github.com/cassieorcasey/conway)** : my Lead Data Science learning roadmap, with notes and progress tracking.
+- **[Subset](https://github.com/cassieorcasey/subset)** : envelope budgeting backed by Google Sheets.
+- **[Wishy](https://github.com/cassieorcasey/wishy)** : a wishlist board for organizing and comparing things I want to buy.
 
 ## Tools I work with
 
